@@ -1,0 +1,97 @@
+{
+  "texts": [
+    {
+      "title": "Volunteering at the Hospital",
+      "sentences": [
+        {
+          "id": "volunteer-001",
+          "english": "As a volunteer, the girl wants to visit sick kids in the hospital to cheer them up.",
+          "translation": "作为一名志愿者，这个女孩想去医院看望生病的孩子们，让他们开心起来。",
+          "parts": [
+            {
+              "text": "As a ",
+              "kind": "plain"
+            },
+            {
+              "text": "volunteer",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "志愿者"
+            },
+            {
+              "text": ", the ",
+              "kind": "plain"
+            },
+            {
+              "text": "girl",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "女孩"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "wants",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "想要"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "to visit",
+              "kind": "phrase",
+              "meaning": "去看望；拜访"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "sick",
+              "kind": "word",
+              "pos": "adjective",
+              "meaning": "生病的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "kids",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "孩子们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "in the hospital",
+              "kind": "phrase",
+              "meaning": "在医院里"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "to cheer them up",
+              "kind": "phrase",
+              "meaning": "使他们高兴起来；给他们打气"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
