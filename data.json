@@ -1838,6 +1838,1049 @@
           ]
         }
       ]
+    },
+
+
+        {
+      "id": "text-3",
+      "title": "The Power of Writing",
+      "sentences": [
+        {
+          "id": "writing-001",
+          "english": "In my ninth-grade writing class last year, I met a cowboy who saved his town, a strict father who demanded his son earn straight A’s, and a modern-day Juliet who died of heartbreak after her parents rejected the love of her young life.",
+          "translation": "去年在我九年级的写作课上，我遇到了一个拯救了自己小镇的牛仔，一个要求儿子全得A的严格父亲，以及一个因父母反对她年轻的爱情而心碎而死的现代朱丽叶。",
+          "parts": [
+            {
+              "text": "In my ninth-grade writing class",
+              "kind": "phrase",
+              "meaning": "在我九年级的写作课上"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "last year",
+              "kind": "phrase",
+              "meaning": "去年"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "I met",
+              "kind": "phrase",
+              "meaning": "我遇到了"
+            },
+            {
+              "text": " a ",
+              "kind": "plain"
+            },
+            {
+              "text": "cowboy",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "牛仔"
+            },
+            {
+              "text": " who ",
+              "kind": "plain"
+            },
+            {
+              "text": "saved",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "拯救"
+            },
+            {
+              "text": " his ",
+              "kind": "plain"
+            },
+            {
+              "text": "town",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "小镇"
+            },
+            {
+              "text": ", a ",
+              "kind": "plain"
+            },
+            {
+              "text": "strict father",
+              "kind": "phrase",
+              "meaning": "严格的父亲"
+            },
+            {
+              "text": " who ",
+              "kind": "plain"
+            },
+            {
+              "text": "demanded",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "要求"
+            },
+            {
+              "text": " his son ",
+              "kind": "plain"
+            },
+            {
+              "text": "earn straight A’s",
+              "kind": "phrase",
+              "meaning": "全得A"
+            },
+            {
+              "text": ", and a ",
+              "kind": "plain"
+            },
+            {
+              "text": "modern-day Juliet",
+              "kind": "phrase",
+              "meaning": "现代朱丽叶"
+            },
+            {
+              "text": " who ",
+              "kind": "plain"
+            },
+            {
+              "text": "died of heartbreak",
+              "kind": "phrase",
+              "meaning": "因心碎而死"
+            },
+            {
+              "text": " after her parents ",
+              "kind": "plain"
+            },
+            {
+              "text": "rejected",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "拒绝"
+            },
+            {
+              "text": " the love of her young life",
+              "kind": "phrase",
+              "meaning": "她年轻的爱情"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "writing-002",
+          "english": "More than once, I found myself wondering just how my students, who’d created these people, knew their subjects so well.",
+          "translation": "不止一次，我发现自己在想，我的学生们是如何如此了解他们所创造的这些人物的。",
+          "parts": [
+            {
+              "text": "More than once",
+              "kind": "phrase",
+              "meaning": "不止一次"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "I found myself",
+              "kind": "phrase",
+              "meaning": "我发现自己"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "wondering",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "想知道"
+            },
+            {
+              "text": " just how ",
+              "kind": "plain"
+            },
+            {
+              "text": "my students",
+              "kind": "phrase",
+              "meaning": "我的学生们"
+            },
+            {
+              "text": ", who’d ",
+              "kind": "plain"
+            },
+            {
+              "text": "created",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "创造"
+            },
+            {
+              "text": " these people, ",
+              "kind": "plain"
+            },
+            {
+              "text": "knew",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "了解"
+            },
+            {
+              "text": " their ",
+              "kind": "plain"
+            },
+            {
+              "text": "subjects",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "主题；人物"
+            },
+            {
+              "text": " so well",
+              "kind": "phrase",
+              "meaning": "如此好"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "writing-003",
+          "english": "But things were different for their first essay, which was about the question: “Why is writing important?”",
+          "translation": "但他们第一篇作文的情况却不同，那篇作文的题目是：“为什么写作很重要？”",
+          "parts": [
+            {
+              "text": "But",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "但是"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "things were different",
+              "kind": "phrase",
+              "meaning": "情况不同"
+            },
+            {
+              "text": " for their ",
+              "kind": "plain"
+            },
+            {
+              "text": "first essay",
+              "kind": "phrase",
+              "meaning": "第一篇作文"
+            },
+            {
+              "text": ", which was about the ",
+              "kind": "plain"
+            },
+            {
+              "text": "question",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "问题"
+            },
+            {
+              "text": ": “",
+              "kind": "plain"
+            },
+            {
+              "text": "Why is writing important?",
+              "kind": "phrase",
+              "meaning": "为什么写作很重要？"
+            },
+            {
+              "text": "”",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "writing-004",
+          "english": "Most of the essays filled less than one page, and few contained a sentence that could be interpreted as a thesis (论点) statement.",
+          "translation": "大多数作文不到一页，很少有句子可以被理解为论点陈述。",
+          "parts": [
+            {
+              "text": "Most of the essays",
+              "kind": "phrase",
+              "meaning": "大多数作文"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "filled",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "写满"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "less than one page",
+              "kind": "phrase",
+              "meaning": "不到一页"
+            },
+            {
+              "text": ", and ",
+              "kind": "plain"
+            },
+            {
+              "text": "few",
+              "kind": "word",
+              "pos": "adjective",
+              "meaning": "很少"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "contained",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "包含"
+            },
+            {
+              "text": " a ",
+              "kind": "plain"
+            },
+            {
+              "text": "sentence",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "句子"
+            },
+            {
+              "text": " that could be ",
+              "kind": "plain"
+            },
+            {
+              "text": "interpreted as",
+              "kind": "phrase",
+              "meaning": "理解为"
+            },
+            {
+              "text": " a ",
+              "kind": "plain"
+            },
+            {
+              "text": "thesis statement",
+              "kind": "phrase",
+              "meaning": "论点陈述"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "writing-005",
+          "english": "I was shocked.",
+          "translation": "我很震惊。",
+          "parts": [
+            {
+              "text": "I",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "我"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "was",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "是"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "shocked",
+              "kind": "word",
+              "pos": "adjective",
+              "meaning": "震惊的"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "writing-006",
+          "english": "Then I realized that the problem was the question itself.",
+          "translation": "然后我意识到问题出在题目本身。",
+          "parts": [
+            {
+              "text": "Then",
+              "kind": "word",
+              "pos": "adverb",
+              "meaning": "然后"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "I realized",
+              "kind": "phrase",
+              "meaning": "我意识到"
+            },
+            {
+              "text": " that the ",
+              "kind": "plain"
+            },
+            {
+              "text": "problem",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "问题"
+            },
+            {
+              "text": " was the ",
+              "kind": "plain"
+            },
+            {
+              "text": "question itself",
+              "kind": "phrase",
+              "meaning": "题目本身"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "writing-007",
+          "english": "They could have written pages on the necessity of computers, but writing, in and of itself, simply didn’t strike them as important.",
+          "translation": "他们本可以就电脑的必要性写上好几页，但写作本身对他们来说根本不重要。",
+          "parts": [
+            {
+              "text": "They could have written",
+              "kind": "phrase",
+              "meaning": "他们本可以写"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "pages",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "好几页"
+            },
+            {
+              "text": " on the ",
+              "kind": "plain"
+            },
+            {
+              "text": "necessity",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "必要性"
+            },
+            {
+              "text": " of ",
+              "kind": "plain"
+            },
+            {
+              "text": "computers",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "电脑"
+            },
+            {
+              "text": ", but ",
+              "kind": "plain"
+            },
+            {
+              "text": "writing",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "写作"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "in and of itself",
+              "kind": "phrase",
+              "meaning": "本身"
+            },
+            {
+              "text": ", simply didn’t ",
+              "kind": "plain"
+            },
+            {
+              "text": "strike them as important",
+              "kind": "phrase",
+              "meaning": "让他们觉得重要"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "writing-008",
+          "english": "This would have to change.",
+          "translation": "这种情况必须改变。",
+          "parts": [
+            {
+              "text": "This",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "这种情况"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "would have to",
+              "kind": "phrase",
+              "meaning": "必须"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "change",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "改变"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "writing-009",
+          "english": "As a new unit started, I asked everyone to write a persuasive piece on a health-related topic of their choice.",
+          "translation": "当一个新单元开始时，我让每个人就自己选择的健康相关话题写一篇议论文。",
+          "parts": [
+            {
+              "text": "As a new unit started",
+              "kind": "phrase",
+              "meaning": "当一个新单元开始时"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "I asked",
+              "kind": "phrase",
+              "meaning": "我要求"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "everyone",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "每个人"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "to write",
+              "kind": "phrase",
+              "meaning": "去写"
+            },
+            {
+              "text": " a ",
+              "kind": "plain"
+            },
+            {
+              "text": "persuasive piece",
+              "kind": "phrase",
+              "meaning": "议论文"
+            },
+            {
+              "text": " on a ",
+              "kind": "plain"
+            },
+            {
+              "text": "health-related topic",
+              "kind": "phrase",
+              "meaning": "健康相关话题"
+            },
+            {
+              "text": " of their choice",
+              "kind": "phrase",
+              "meaning": "他们自己选择的"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "writing-010",
+          "english": "This time they found the exercise much more interesting.",
+          "translation": "这一次他们觉得这个练习有趣多了。",
+          "parts": [
+            {
+              "text": "This time",
+              "kind": "phrase",
+              "meaning": "这一次"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "they found",
+              "kind": "phrase",
+              "meaning": "他们觉得"
+            },
+            {
+              "text": " the ",
+              "kind": "plain"
+            },
+            {
+              "text": "exercise",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "练习"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "much more interesting",
+              "kind": "phrase",
+              "meaning": "有趣多了"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "writing-011",
+          "english": "For the next two assignments, a personal-narrative unit followed by a creative-writing workshop, I only required that the piece meet the specifications of its genre (体裁) and that it contain a thesis.",
+          "translation": "在接下来的两项作业中——个人叙事单元和创意写作工作坊——我只要求作品符合其体裁的规范并包含一个论点。",
+          "parts": [
+            {
+              "text": "For the next two assignments",
+              "kind": "phrase",
+              "meaning": "在接下来的两项作业中"
+            },
+            {
+              "text": ", a ",
+              "kind": "plain"
+            },
+            {
+              "text": "personal-narrative unit",
+              "kind": "phrase",
+              "meaning": "个人叙事单元"
+            },
+            {
+              "text": " followed by a ",
+              "kind": "plain"
+            },
+            {
+              "text": "creative-writing workshop",
+              "kind": "phrase",
+              "meaning": "创意写作工作坊"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "I only required",
+              "kind": "phrase",
+              "meaning": "我只要求"
+            },
+            {
+              "text": " that the piece ",
+              "kind": "plain"
+            },
+            {
+              "text": "meet the specifications",
+              "kind": "phrase",
+              "meaning": "符合规范"
+            },
+            {
+              "text": " of its ",
+              "kind": "plain"
+            },
+            {
+              "text": "genre",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "体裁"
+            },
+            {
+              "text": " and that it ",
+              "kind": "plain"
+            },
+            {
+              "text": "contain a thesis",
+              "kind": "phrase",
+              "meaning": "包含一个论点"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "writing-012",
+          "english": "The results were staggering.",
+          "translation": "结果令人震惊。",
+          "parts": [
+            {
+              "text": "The results",
+              "kind": "phrase",
+              "meaning": "结果"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "were",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "是"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "staggering",
+              "kind": "word",
+              "pos": "adjective",
+              "meaning": "令人震惊的；惊人的"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "writing-013",
+          "english": "The students took on diverse topics and turned in stories, 10 to 20 pages each, with characters that broadened my view and touched my heart.",
+          "translation": "学生们选择了各种各样的主题，交上来的故事每篇长达10到20页，其中的人物拓宽了我的视野，触动了我的心。",
+          "parts": [
+            {
+              "text": "The students",
+              "kind": "phrase",
+              "meaning": "学生们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "took on",
+              "kind": "phrase",
+              "meaning": "选择；承担"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "diverse topics",
+              "kind": "phrase",
+              "meaning": "各种各样的主题"
+            },
+            {
+              "text": " and ",
+              "kind": "plain"
+            },
+            {
+              "text": "turned in",
+              "kind": "phrase",
+              "meaning": "交上"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "stories",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "故事"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "10 to 20 pages each",
+              "kind": "phrase",
+              "meaning": "每篇10到20页"
+            },
+            {
+              "text": ", with ",
+              "kind": "plain"
+            },
+            {
+              "text": "characters",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "人物"
+            },
+            {
+              "text": " that ",
+              "kind": "plain"
+            },
+            {
+              "text": "broadened my view",
+              "kind": "phrase",
+              "meaning": "拓宽了我的视野"
+            },
+            {
+              "text": " and ",
+              "kind": "plain"
+            },
+            {
+              "text": "touched my heart",
+              "kind": "phrase",
+              "meaning": "触动了我的心"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "writing-014",
+          "english": "I walked into class believing that writing is important as a means of communication.",
+          "translation": "我走进教室时相信写作作为沟通的手段是重要的。",
+          "parts": [
+            {
+              "text": "I walked into class",
+              "kind": "phrase",
+              "meaning": "我走进教室"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "believing",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "相信"
+            },
+            {
+              "text": " that ",
+              "kind": "plain"
+            },
+            {
+              "text": "writing",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "写作"
+            },
+            {
+              "text": " is ",
+              "kind": "plain"
+            },
+            {
+              "text": "important",
+              "kind": "word",
+              "pos": "adjective",
+              "meaning": "重要的"
+            },
+            {
+              "text": " as a ",
+              "kind": "plain"
+            },
+            {
+              "text": "means of communication",
+              "kind": "phrase",
+              "meaning": "沟通的手段"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "writing-015",
+          "english": "However, my students demonstrated something more important to me.",
+          "translation": "然而，我的学生们向我展示了更重要的东西。",
+          "parts": [
+            {
+              "text": "However",
+              "kind": "word",
+              "pos": "adverb",
+              "meaning": "然而"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "my students",
+              "kind": "phrase",
+              "meaning": "我的学生们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "demonstrated",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "展示"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "something more important",
+              "kind": "phrase",
+              "meaning": "更重要的东西"
+            },
+            {
+              "text": " to me",
+              "kind": "phrase",
+              "meaning": "对我来说"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "writing-016",
+          "english": "When the final bell rang in June, I walked away with a yearbook full of messages about writing’s most powerful significance — the ability to connect people, to put us in another’s skin, to teach us what it means to be human.",
+          "translation": "当六月的下课铃响起时，我带走了一本满是留言的年鉴，这些留言讲述了写作最强大的意义——连接人与人的能力，让我们设身处地理解他人，教会我们人之所以为人的意义。",
+          "parts": [
+            {
+              "text": "When the final bell rang",
+              "kind": "phrase",
+              "meaning": "当下课铃响起时"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "in June",
+              "kind": "phrase",
+              "meaning": "在六月"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "I walked away",
+              "kind": "phrase",
+              "meaning": "我离开"
+            },
+            {
+              "text": " with a ",
+              "kind": "plain"
+            },
+            {
+              "text": "yearbook",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "年鉴"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "full of messages",
+              "kind": "phrase",
+              "meaning": "满是留言"
+            },
+            {
+              "text": " about ",
+              "kind": "plain"
+            },
+            {
+              "text": "writing’s most powerful significance",
+              "kind": "phrase",
+              "meaning": "写作最强大的意义"
+            },
+            {
+              "text": " — the ",
+              "kind": "plain"
+            },
+            {
+              "text": "ability to connect people",
+              "kind": "phrase",
+              "meaning": "连接人与人的能力"
+            },
+            {
+              "text": ", to ",
+              "kind": "plain"
+            },
+            {
+              "text": "put us in another’s skin",
+              "kind": "phrase",
+              "meaning": "让我们设身处地理解他人"
+            },
+            {
+              "text": ", to ",
+              "kind": "plain"
+            },
+            {
+              "text": "teach us what it means to be human",
+              "kind": "phrase",
+              "meaning": "教会我们人之所以为人的意义"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
