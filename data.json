@@ -1,61 +1,664 @@
 {
   "texts": [
     {
-      "title": "Volunteering at the Hospital",
+      "title": "The CARE Club",
       "sentences": [
         {
-          "id": "volunteer-001",
-          "english": "As a volunteer, the girl wants to visit sick kids in the hospital to cheer them up.",
-          "translation": "作为一名志愿者，这个女孩想去医院看望生病的孩子们，让他们开心起来。",
+          "id": "care-001",
+          "english": "Jenny and her twin sister Kate learned how they should care for others during a volunteer activity.",
+          "translation": "珍妮和她的双胞胎妹妹凯特在一次志愿活动中学会了如何关心他人。",
           "parts": [
             {
-              "text": "As a ",
+              "text": "Jenny",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "珍妮（人名）"
+            },
+            {
+              "text": " and ",
               "kind": "plain"
             },
             {
-              "text": "volunteer",
+              "text": "her",
               "kind": "word",
-              "pos": "noun",
-              "meaning": "志愿者"
-            },
-            {
-              "text": ", the ",
-              "kind": "plain"
-            },
-            {
-              "text": "girl",
-              "kind": "word",
-              "pos": "noun",
-              "meaning": "女孩"
+              "pos": "pronoun",
+              "meaning": "她的"
             },
             {
               "text": " ",
               "kind": "plain"
             },
             {
-              "text": "wants",
+              "text": "twin sister",
+              "kind": "phrase",
+              "meaning": "双胞胎妹妹"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "Kate",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "凯特（人名）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "learned",
               "kind": "word",
               "pos": "verb",
-              "meaning": "想要"
+              "meaning": "学会了"
             },
             {
               "text": " ",
               "kind": "plain"
             },
             {
-              "text": "to visit",
+              "text": "how",
+              "kind": "word",
+              "pos": "adverb",
+              "meaning": "如何"
+            },
+            {
+              "text": " they should ",
+              "kind": "plain"
+            },
+            {
+              "text": "care for",
               "kind": "phrase",
-              "meaning": "去看望；拜访"
+              "meaning": "关心；照顾"
             },
             {
               "text": " ",
               "kind": "plain"
             },
             {
-              "text": "sick",
+              "text": "others",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "他人"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "during",
+              "kind": "word",
+              "pos": "preposition",
+              "meaning": "在……期间"
+            },
+            {
+              "text": " a ",
+              "kind": "plain"
+            },
+            {
+              "text": "volunteer activity",
+              "kind": "phrase",
+              "meaning": "志愿活动"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "care-002",
+          "english": "“Let’s start a new club at our school called The CARE CLUB!” Kate said.",
+          "translation": "“我们在学校成立一个叫关爱俱乐部的新社团吧！”凯特说。",
+          "parts": [
+            {
+              "text": "“",
+              "kind": "plain"
+            },
+            {
+              "text": "Let’s",
+              "kind": "word",
+              "pos": "phrase",
+              "meaning": "让我们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "start",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "开始；成立"
+            },
+            {
+              "text": " a ",
+              "kind": "plain"
+            },
+            {
+              "text": "new",
               "kind": "word",
               "pos": "adjective",
-              "meaning": "生病的"
+              "meaning": "新的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "club",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "俱乐部；社团"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "at our school",
+              "kind": "phrase",
+              "meaning": "在我们学校"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "called",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "叫做"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "The CARE CLUB",
+              "kind": "phrase",
+              "meaning": "关爱俱乐部"
+            },
+            {
+              "text": "!” ",
+              "kind": "plain"
+            },
+            {
+              "text": "Kate",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "凯特"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "said",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "说"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "care-003",
+          "english": "“CARE can stand for Caring And Respecting Everybody,” Jenny agreed.",
+          "translation": "“CARE可以代表关心和尊重每一个人，”珍妮同意道。",
+          "parts": [
+            {
+              "text": "“",
+              "kind": "plain"
+            },
+            {
+              "text": "CARE",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "CARE（缩写）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "can",
+              "kind": "word",
+              "pos": "modal",
+              "meaning": "可以"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "stand for",
+              "kind": "phrase",
+              "meaning": "代表；意味着"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "Caring",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "关心"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "And",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "和"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "Respecting",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "尊重"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "Everybody",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "每一个人"
+            },
+            {
+              "text": ",” ",
+              "kind": "plain"
+            },
+            {
+              "text": "Jenny",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "珍妮"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "agreed",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "同意"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "care-004",
+          "english": "They often talked about what they would do to show others that they were loved.",
+          "translation": "她们经常谈论她们会做什么来向别人展示他们被爱着。",
+          "parts": [
+            {
+              "text": "They",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "often",
+              "kind": "word",
+              "pos": "adverb",
+              "meaning": "经常"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "talked about",
+              "kind": "phrase",
+              "meaning": "谈论"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "what",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "什么"
+            },
+            {
+              "text": " they would ",
+              "kind": "plain"
+            },
+            {
+              "text": "do",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "做"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "to show",
+              "kind": "phrase",
+              "meaning": "来展示"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "others",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "别人"
+            },
+            {
+              "text": " that they were ",
+              "kind": "plain"
+            },
+            {
+              "text": "loved",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "被爱"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "care-005",
+          "english": "One day they helped a little boy on the playground when he was being laughed at by other kids.",
+          "translation": "有一天，她们在操场上帮助了一个正被其他孩子嘲笑的小男孩。",
+          "parts": [
+            {
+              "text": "One day",
+              "kind": "phrase",
+              "meaning": "有一天"
+            },
+            {
+              "text": " they ",
+              "kind": "plain"
+            },
+            {
+              "text": "helped",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "帮助"
+            },
+            {
+              "text": " a ",
+              "kind": "plain"
+            },
+            {
+              "text": "little boy",
+              "kind": "phrase",
+              "meaning": "小男孩"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "on the playground",
+              "kind": "phrase",
+              "meaning": "在操场上"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "when",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "当……时"
+            },
+            {
+              "text": " he was being ",
+              "kind": "plain"
+            },
+            {
+              "text": "laughed at",
+              "kind": "phrase",
+              "meaning": "被嘲笑"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "by",
+              "kind": "word",
+              "pos": "preposition",
+              "meaning": "被"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "other kids",
+              "kind": "phrase",
+              "meaning": "其他孩子"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "care-006",
+          "english": "Another day they stayed after school to help a little girl with her math.",
+          "translation": "另一天，她们放学后留下来帮助一个小女孩做数学。",
+          "parts": [
+            {
+              "text": "Another day",
+              "kind": "phrase",
+              "meaning": "另一天"
+            },
+            {
+              "text": " they ",
+              "kind": "plain"
+            },
+            {
+              "text": "stayed",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "留下来"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "after school",
+              "kind": "phrase",
+              "meaning": "放学后"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "to help",
+              "kind": "phrase",
+              "meaning": "去帮助"
+            },
+            {
+              "text": " a ",
+              "kind": "plain"
+            },
+            {
+              "text": "little girl",
+              "kind": "phrase",
+              "meaning": "小女孩"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "with",
+              "kind": "word",
+              "pos": "preposition",
+              "meaning": "在……方面"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "her",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "math",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "数学"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "care-007",
+          "english": "They loved helping others and they had so much fun doing it as well.",
+          "translation": "她们喜欢帮助别人，而且这样做也很有趣。",
+          "parts": [
+            {
+              "text": "They",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "loved",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "喜欢"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "helping",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "帮助"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "others",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "别人"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "而且"
+            },
+            {
+              "text": " they ",
+              "kind": "plain"
+            },
+            {
+              "text": "had so much fun",
+              "kind": "phrase",
+              "meaning": "玩得很开心；很有趣"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "doing it",
+              "kind": "phrase",
+              "meaning": "做这件事"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "as well",
+              "kind": "phrase",
+              "meaning": "也"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "care-008",
+          "english": "Before too long, many kids at school found the twins’ behavior meaningful and began to join the club.",
+          "translation": "不久之后，学校里的许多孩子发现这对双胞胎的行为很有意义，并开始加入俱乐部。",
+          "parts": [
+            {
+              "text": "Before too long",
+              "kind": "phrase",
+              "meaning": "不久之后"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "many",
+              "kind": "word",
+              "pos": "adjective",
+              "meaning": "许多"
             },
             {
               "text": " ",
@@ -72,9 +675,323 @@
               "kind": "plain"
             },
             {
-              "text": "in the hospital",
+              "text": "at school",
               "kind": "phrase",
-              "meaning": "在医院里"
+              "meaning": "在学校"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "found",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "发现"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "the twins’",
+              "kind": "phrase",
+              "meaning": "这对双胞胎的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "behavior",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "行为"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "meaningful",
+              "kind": "word",
+              "pos": "adjective",
+              "meaning": "有意义的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "并且"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "began to",
+              "kind": "phrase",
+              "meaning": "开始"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "join",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "加入"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "the club",
+              "kind": "phrase",
+              "meaning": "俱乐部"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "care-009",
+          "english": "Everyone promised to show love to others.",
+          "translation": "每个人都承诺向他人表达爱。",
+          "parts": [
+            {
+              "text": "Everyone",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "每个人"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "promised",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "承诺"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "to show",
+              "kind": "phrase",
+              "meaning": "表达；展示"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "love",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "爱"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "to",
+              "kind": "word",
+              "pos": "preposition",
+              "meaning": "向"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "others",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "他人"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "care-010",
+          "english": "They had weekly meetings to plan whom they would help and how they would do it.",
+          "translation": "她们每周开会计划帮助谁以及如何帮助。",
+          "parts": [
+            {
+              "text": "They",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "had",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "举行"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "weekly",
+              "kind": "word",
+              "pos": "adjective",
+              "meaning": "每周的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "meetings",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "会议"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "to plan",
+              "kind": "phrase",
+              "meaning": "来计划"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "whom",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "谁"
+            },
+            {
+              "text": " they would ",
+              "kind": "plain"
+            },
+            {
+              "text": "help",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "帮助"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "以及"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "how",
+              "kind": "word",
+              "pos": "adverb",
+              "meaning": "如何"
+            },
+            {
+              "text": " they would ",
+              "kind": "plain"
+            },
+            {
+              "text": "do it",
+              "kind": "phrase",
+              "meaning": "做这件事"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "care-011",
+          "english": "They made some cards for sick people to cheer them up.",
+          "translation": "她们为生病的人制作了一些卡片，让他们振作起来。",
+          "parts": [
+            {
+              "text": "They",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "made",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "制作"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "some",
+              "kind": "word",
+              "pos": "determiner",
+              "meaning": "一些"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "cards",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "卡片"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "for",
+              "kind": "word",
+              "pos": "preposition",
+              "meaning": "为"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "sick people",
+              "kind": "phrase",
+              "meaning": "生病的人"
             },
             {
               "text": " ",
@@ -83,7 +1000,7 @@
             {
               "text": "to cheer them up",
               "kind": "phrase",
-              "meaning": "使他们高兴起来；给他们打气"
+              "meaning": "让他们振作起来；使他们开心"
             },
             {
               "text": ".",
