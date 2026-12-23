@@ -1,6 +1,7 @@
 {
   "texts": [
     {
+      "id": "text-1",
       "title": "The CARE Club",
       "sentences": [
         {
@@ -1001,6 +1002,834 @@
               "text": "to cheer them up",
               "kind": "phrase",
               "meaning": "让他们振作起来；使他们开心"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "text-2",
+      "title": "Lin Qiaozhi: A Dedicated Doctor",
+      "sentences": [
+        {
+          "id": "lin-001",
+          "english": "When she was 18, most girls got married.",
+          "translation": "她18岁的时候，大多数女孩都结婚了。",
+          "parts": [
+            {
+              "text": "When",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "当……时"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "she",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "was",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "是"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "18",
+              "kind": "word",
+              "pos": "number",
+              "meaning": "18岁"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "most",
+              "kind": "word",
+              "pos": "adjective",
+              "meaning": "大多数"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "girls",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "女孩们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "got married",
+              "kind": "phrase",
+              "meaning": "结婚了"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "lin-002",
+          "english": "Lin chose to study and work instead.",
+          "translation": "林却选择了学习和工作。",
+          "parts": [
+            {
+              "text": "Lin",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "林（人名）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "chose",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "选择"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "to study",
+              "kind": "phrase",
+              "meaning": "去学习"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "和"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "work",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "工作"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "instead",
+              "kind": "word",
+              "pos": "adverb",
+              "meaning": "反而；代替"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "lin-003",
+          "english": "She said she would rather stay single and study all her life.",
+          "translation": "她说她宁愿一辈子单身并学习。",
+          "parts": [
+            {
+              "text": "She",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "said",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "说"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "she",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "would rather",
+              "kind": "phrase",
+              "meaning": "宁愿"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "stay single",
+              "kind": "phrase",
+              "meaning": "保持单身"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "并且"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "study",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "学习"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "all her life",
+              "kind": "phrase",
+              "meaning": "一辈子；终身"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "lin-004",
+          "english": "She studied medicine and became a top doctor.",
+          "translation": "她学习医学，成为了一名顶尖的医生。",
+          "parts": [
+            {
+              "text": "She",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "studied",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "学习"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "medicine",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "医学"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "并且"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "became",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "成为"
+            },
+            {
+              "text": " a ",
+              "kind": "plain"
+            },
+            {
+              "text": "top",
+              "kind": "word",
+              "pos": "adjective",
+              "meaning": "顶尖的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "doctor",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "医生"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "lin-005",
+          "english": "America invited her to stay, but she said no.",
+          "translation": "美国邀请她留下来，但她拒绝了。",
+          "parts": [
+            {
+              "text": "America",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "美国"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "invited",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "邀请"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "her",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "to stay",
+              "kind": "phrase",
+              "meaning": "留下来"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "but",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "但是"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "she",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "said no",
+              "kind": "phrase",
+              "meaning": "拒绝了；说不"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "lin-006",
+          "english": "She wanted to help women and children in China.",
+          "translation": "她想帮助中国的妇女和儿童。",
+          "parts": [
+            {
+              "text": "She",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "wanted",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "想要"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "to help",
+              "kind": "phrase",
+              "meaning": "去帮助"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "women",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "妇女"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "和"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "children",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "儿童"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "in China",
+              "kind": "phrase",
+              "meaning": "在中国"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "lin-007",
+          "english": "During the war, the hospital department closed.",
+          "translation": "战争期间，医院的科室关闭了。",
+          "parts": [
+            {
+              "text": "During",
+              "kind": "word",
+              "pos": "preposition",
+              "meaning": "在……期间"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "the war",
+              "kind": "phrase",
+              "meaning": "战争"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "the",
+              "kind": "word",
+              "pos": "article",
+              "meaning": "这个"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "hospital department",
+              "kind": "phrase",
+              "meaning": "医院科室"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "closed",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "关闭了"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "lin-008",
+          "english": "She opened a private clinic, charged low fees, and even rode a donkey to far villages.",
+          "translation": "她开了一家私人诊所，收费很低，甚至骑着驴去偏远的村庄。",
+          "parts": [
+            {
+              "text": "She",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "opened",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "开设"
+            },
+            {
+              "text": " a ",
+              "kind": "plain"
+            },
+            {
+              "text": "private clinic",
+              "kind": "phrase",
+              "meaning": "私人诊所"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "charged",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "收取"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "low fees",
+              "kind": "phrase",
+              "meaning": "低廉的费用"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "并且"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "even",
+              "kind": "word",
+              "pos": "adverb",
+              "meaning": "甚至"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "rode",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "骑"
+            },
+            {
+              "text": " a ",
+              "kind": "plain"
+            },
+            {
+              "text": "donkey",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "驴"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "to far villages",
+              "kind": "phrase",
+              "meaning": "去偏远的村庄"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "lin-009",
+          "english": "She delivered over 50,000 babies.",
+          "translation": "她接生了超过五万名婴儿。",
+          "parts": [
+            {
+              "text": "She",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "delivered",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "接生"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "over",
+              "kind": "word",
+              "pos": "preposition",
+              "meaning": "超过"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "50,000",
+              "kind": "word",
+              "pos": "number",
+              "meaning": "五万"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "babies",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "婴儿"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "lin-010",
+          "english": "She never married and never really retired.",
+          "translation": "她从未结婚，也从未真正退休。",
+          "parts": [
+            {
+              "text": "She",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "never",
+              "kind": "word",
+              "pos": "adverb",
+              "meaning": "从未"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "married",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "结婚"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "并且"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "never",
+              "kind": "word",
+              "pos": "adverb",
+              "meaning": "从未"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "really",
+              "kind": "word",
+              "pos": "adverb",
+              "meaning": "真正地"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "retired",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "退休"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "lin-011",
+          "english": "Before she died, she still thought of others.",
+          "translation": "在她去世前，她仍然想着别人。",
+          "parts": [
+            {
+              "text": "Before",
+              "kind": "word",
+              "pos": "preposition",
+              "meaning": "在……之前"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "she",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "died",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "去世"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "she",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "她"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "still",
+              "kind": "word",
+              "pos": "adverb",
+              "meaning": "仍然"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "thought of",
+              "kind": "phrase",
+              "meaning": "想着；关心"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "others",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "别人"
             },
             {
               "text": ".",
