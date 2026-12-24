@@ -523,7 +523,7 @@
               "text": "upsets",
               "kind": "word",
               "pos": "verb",
-              "meaning": "使烦恼；使心烦（upset的第三人称单数形式）"
+              "meaning": "使烦恼）"
             },
             {
               "text": " ",
@@ -531,9 +531,7 @@
             },
             {
               "text": "me",
-              "kind": "word",
-              "pos": "pronoun",
-              "meaning": "我（宾格）"
+              "kind": "plain"
             },
             {
               "text": " ",
@@ -543,7 +541,7 @@
               "text": "no end",
               "kind": "phrase",
               "pos": "adverbial phrase",
-              "meaning": "极其；非常；无比"
+              "meaning": "非常"
             },
             {
               "text": " ",
@@ -563,7 +561,7 @@
               "text": "while",
               "kind": "word",
               "pos": "conjunction",
-              "meaning": "当……的时候；然而"
+              "meaning": "当……的时候"
             },
             {
               "text": " ",
@@ -571,9 +569,7 @@
             },
             {
               "text": "all",
-              "kind": "word",
-              "pos": "determiner",
-              "meaning": "所有的；全部的"
+              "kind": "plain"
             },
             {
               "text": " ",
@@ -581,9 +577,7 @@
             },
             {
               "text": "the",
-              "kind": "word",
-              "pos": "article",
-              "meaning": "这些；该（定冠词）"
+              "kind": "plain"
             },
             {
               "text": " ",
@@ -613,7 +607,7 @@
               "text": "debating",
               "kind": "word",
               "pos": "gerund/present participle",
-              "meaning": "争论；辩论"
+              "meaning": "争论"
             },
             {
               "text": " ",
@@ -623,7 +617,7 @@
               "text": "which",
               "kind": "word",
               "pos": "determiner",
-              "meaning": "哪一个；哪种"
+              "meaning": "哪一个"
             },
             {
               "text": " ",
@@ -641,9 +635,7 @@
             },
             {
               "text": "is",
-              "kind": "word",
-              "pos": "verb",
-              "meaning": "是"
+              "kind": "plain"
             },
             {
               "text": " ",
@@ -651,9 +643,7 @@
             },
             {
               "text": "best",
-              "kind": "word",
-              "pos": "adjective",
-              "meaning": "最好的"
+              "kind": "plain"
             },
             {
               "text": ", ",
@@ -733,7 +723,7 @@
               "text": "are left",
               "kind": "phrase",
               "pos": "passive verb phrase",
-              "meaning": "被置于……状态；结果变得"
+              "meaning": "被置于……状态"
             },
             {
               "text": " ",
@@ -743,7 +733,7 @@
               "text": "confused",
               "kind": "word",
               "pos": "adjective/past participle",
-              "meaning": "困惑的；不知所措的"
+              "meaning": "困惑的"
             },
             {
               "text": " ",
@@ -763,7 +753,7 @@
               "text": "all of",
               "kind": "phrase",
               "pos": "determiner phrase",
-              "meaning": "所有的；全部的"
+              "meaning": "所有的"
             },
             {
               "text": " ",
@@ -771,9 +761,7 @@
             },
             {
               "text": "the",
-              "kind": "word",
-              "pos": "article",
-              "meaning": "这些；该（定冠词）"
+              "kind": "plain"
             },
             {
               "text": " ",
@@ -783,7 +771,7 @@
               "text": "conflicting",
               "kind": "word",
               "pos": "adjective",
-              "meaning": "相互矛盾的；冲突的"
+              "meaning": "相互矛盾的"
             },
             {
               "text": " ",
@@ -794,323 +782,6 @@
               "kind": "word",
               "pos": "noun",
               "meaning": "信息；消息"
-            },
-            {
-              "text": ".",
-              "kind": "plain"
-            }
-          ]
-        },
-        {
-          "id": "text-02",
-          "english": "The end result is that we feel like we can't focus or that we focus on the wrong things and so we take less action, make less progress, and stay the same when we could be improving.",
-          "translation": "最终结果是，我们觉得自己无法集中注意力，或者把注意力放在了错误的事情上，因此我们采取的行动更少，取得的进步更小，并且停滞不前，而实际上我们本可以不断进步。",
-          "parts": [
-            {
-              "text": "The",
-              "kind": "word",
-              "pos": "article",
-              "meaning": "这个；该（定冠词）"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "end result",
-              "kind": "phrase",
-              "pos": "noun phrase",
-              "meaning": "最终结果"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "is",
-              "kind": "word",
-              "pos": "verb",
-              "meaning": "是"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "that",
-              "kind": "word",
-              "pos": "conjunction",
-              "meaning": "引导表语从句；……这一事实"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "we",
-              "kind": "word",
-              "pos": "pronoun",
-              "meaning": "我们"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "feel like",
-              "kind": "phrase",
-              "pos": "verb phrase",
-              "meaning": "觉得；感觉好像"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "we",
-              "kind": "word",
-              "pos": "pronoun",
-              "meaning": "我们"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "can't",
-              "kind": "word",
-              "pos": "modal verb + not",
-              "meaning": "不能；无法（cannot的缩写）"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "focus",
-              "kind": "word",
-              "pos": "verb",
-              "meaning": "集中注意力；聚焦"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "or",
-              "kind": "word",
-              "pos": "conjunction",
-              "meaning": "或者；还是"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "that",
-              "kind": "word",
-              "pos": "conjunction",
-              "meaning": "引导并列的宾语从句"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "we",
-              "kind": "word",
-              "pos": "pronoun",
-              "meaning": "我们"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "focus on",
-              "kind": "phrase",
-              "pos": "verb phrase",
-              "meaning": "把注意力集中在；关注"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "the",
-              "kind": "word",
-              "pos": "article",
-              "meaning": "这些；该（定冠词）"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "wrong",
-              "kind": "word",
-              "pos": "adjective",
-              "meaning": "错误的；不合适的"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "things",
-              "kind": "word",
-              "pos": "noun",
-              "meaning": "事情；事物"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "and so",
-              "kind": "phrase",
-              "pos": "conjunction",
-              "meaning": "因此；所以"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "we",
-              "kind": "word",
-              "pos": "pronoun",
-              "meaning": "我们"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "take",
-              "kind": "word",
-              "pos": "verb",
-              "meaning": "采取；进行"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "less",
-              "kind": "word",
-              "pos": "determiner",
-              "meaning": "更少的"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "action",
-              "kind": "word",
-              "pos": "noun",
-              "meaning": "行动；举措"
-            },
-            {
-              "text": ", ",
-              "kind": "plain"
-            },
-            {
-              "text": "make",
-              "kind": "word",
-              "pos": "verb",
-              "meaning": "取得；创造"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "less",
-              "kind": "word",
-              "pos": "determiner",
-              "meaning": "更少的"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "progress",
-              "kind": "word",
-              "pos": "noun",
-              "meaning": "进步；进展"
-            },
-            {
-              "text": ", ",
-              "kind": "plain"
-            },
-            {
-              "text": "and",
-              "kind": "word",
-              "pos": "conjunction",
-              "meaning": "并且；和"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "stay",
-              "kind": "word",
-              "pos": "verb",
-              "meaning": "保持；停留"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "the same",
-              "kind": "phrase",
-              "pos": "adjective phrase",
-              "meaning": "保持原样；没有变化"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "when",
-              "kind": "word",
-              "pos": "conjunction",
-              "meaning": "而；尽管（此处表示对比）"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "we",
-              "kind": "word",
-              "pos": "pronoun",
-              "meaning": "我们"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "could be",
-              "kind": "phrase",
-              "pos": "modal verb phrase",
-              "meaning": "本可以；能够"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "improving",
-              "kind": "word",
-              "pos": "present participle",
-              "meaning": "不断改善；持续进步"
             },
             {
               "text": ".",
