@@ -501,6 +501,627 @@
     },
 
 
+    {
+      "title": "Conflicting Information and Taking Action",
+      "sentences": [
+        {
+          "id": "text-01",
+          "english": "This upsets me no end because while all the experts are busy debating which option is best, the people who want to improve their lives are left confused by all of the conflicting information.",
+          "translation": "这让我极其烦恼，因为当所有专家都忙着争论哪种选择最好时，那些想要改善自己生活的人却被各种相互矛盾的信息弄得不知所措。",
+          "parts": [
+            {
+              "text": "This",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "这；这件事"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "upsets",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "使烦恼；使心烦（upset的第三人称单数形式）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "me",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "我（宾格）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "no end",
+              "kind": "phrase",
+              "pos": "adverbial phrase",
+              "meaning": "极其；非常；无比"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "because",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "因为"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "while",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "当……的时候；然而"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "all",
+              "kind": "word",
+              "pos": "determiner",
+              "meaning": "所有的；全部的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "the",
+              "kind": "word",
+              "pos": "article",
+              "meaning": "这些；该（定冠词）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "experts",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "专家"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "are busy",
+              "kind": "phrase",
+              "pos": "verb phrase",
+              "meaning": "正忙于"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "debating",
+              "kind": "word",
+              "pos": "gerund/present participle",
+              "meaning": "争论；辩论"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "which",
+              "kind": "word",
+              "pos": "determiner",
+              "meaning": "哪一个；哪种"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "option",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "选择；选项"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "is",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "是"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "best",
+              "kind": "word",
+              "pos": "adjective",
+              "meaning": "最好的"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "the",
+              "kind": "word",
+              "pos": "article",
+              "meaning": "这些；该（定冠词）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "people",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "人们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "who",
+              "kind": "word",
+              "pos": "relative pronoun",
+              "meaning": "……的人；引导定语从句"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "want to",
+              "kind": "phrase",
+              "pos": "verb phrase",
+              "meaning": "想要；希望"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "improve",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "改善；提高"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "their",
+              "kind": "word",
+              "pos": "possessive determiner",
+              "meaning": "他们的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "lives",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "生活；生命（life的复数形式）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "are left",
+              "kind": "phrase",
+              "pos": "passive verb phrase",
+              "meaning": "被置于……状态；结果变得"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "confused",
+              "kind": "word",
+              "pos": "adjective/past participle",
+              "meaning": "困惑的；不知所措的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "by",
+              "kind": "word",
+              "pos": "preposition",
+              "meaning": "被；由于"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "all of",
+              "kind": "phrase",
+              "pos": "determiner phrase",
+              "meaning": "所有的；全部的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "the",
+              "kind": "word",
+              "pos": "article",
+              "meaning": "这些；该（定冠词）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "conflicting",
+              "kind": "word",
+              "pos": "adjective",
+              "meaning": "相互矛盾的；冲突的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "information",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "信息；消息"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "text-02",
+          "english": "The end result is that we feel like we can't focus or that we focus on the wrong things and so we take less action, make less progress, and stay the same when we could be improving.",
+          "translation": "最终结果是，我们觉得自己无法集中注意力，或者把注意力放在了错误的事情上，因此我们采取的行动更少，取得的进步更小，并且停滞不前，而实际上我们本可以不断进步。",
+          "parts": [
+            {
+              "text": "The",
+              "kind": "word",
+              "pos": "article",
+              "meaning": "这个；该（定冠词）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "end result",
+              "kind": "phrase",
+              "pos": "noun phrase",
+              "meaning": "最终结果"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "is",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "是"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "that",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "引导表语从句；……这一事实"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "we",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "我们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "feel like",
+              "kind": "phrase",
+              "pos": "verb phrase",
+              "meaning": "觉得；感觉好像"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "we",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "我们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "can't",
+              "kind": "word",
+              "pos": "modal verb + not",
+              "meaning": "不能；无法（cannot的缩写）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "focus",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "集中注意力；聚焦"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "or",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "或者；还是"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "that",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "引导并列的宾语从句"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "we",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "我们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "focus on",
+              "kind": "phrase",
+              "pos": "verb phrase",
+              "meaning": "把注意力集中在；关注"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "the",
+              "kind": "word",
+              "pos": "article",
+              "meaning": "这些；该（定冠词）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "wrong",
+              "kind": "word",
+              "pos": "adjective",
+              "meaning": "错误的；不合适的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "things",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "事情；事物"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "and so",
+              "kind": "phrase",
+              "pos": "conjunction",
+              "meaning": "因此；所以"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "we",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "我们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "take",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "采取；进行"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "less",
+              "kind": "word",
+              "pos": "determiner",
+              "meaning": "更少的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "action",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "行动；举措"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "make",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "取得；创造"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "less",
+              "kind": "word",
+              "pos": "determiner",
+              "meaning": "更少的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "progress",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "进步；进展"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "并且；和"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "stay",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "保持；停留"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "the same",
+              "kind": "phrase",
+              "pos": "adjective phrase",
+              "meaning": "保持原样；没有变化"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "when",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "而；尽管（此处表示对比）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "we",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "我们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "could be",
+              "kind": "phrase",
+              "pos": "modal verb phrase",
+              "meaning": "本可以；能够"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "improving",
+              "kind": "word",
+              "pos": "present participle",
+              "meaning": "不断改善；持续进步"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        }
+      ]
+    },
+
+
 
     
     {
