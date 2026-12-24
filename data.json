@@ -1,5 +1,508 @@
 {
   "texts": [
+
+
+    {
+      "title": "July Offer and Calling for Help",
+      "sentences": [
+        {
+          "id": "text-01",
+          "english": "(例句)Just 99 yuan all July!",
+          "translation": "整个七月只要99元！",
+          "parts": [
+            {
+              "text": "Just",
+              "kind": "word",
+              "pos": "adverb",
+              "meaning": "仅仅；只"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "99 yuan",
+              "kind": "phrase",
+              "pos": "phrase",
+              "meaning": "99元"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "all",
+              "kind": "word",
+              "pos": "determiner",
+              "meaning": "整个；全部的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "July",
+              "kind": "word",
+              "pos": "proper noun",
+              "meaning": "七月"
+            },
+            {
+              "text": "!",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "text-02",
+          "english": "（例句）Children under 1.2 m enjoy it free.",
+          "translation": "身高不足1.2米的儿童可以免费享受这项服务。",
+          "parts": [
+            {
+              "text": "Children",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "儿童；孩子们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "under",
+              "kind": "word",
+              "pos": "preposition",
+              "meaning": "低于；不足"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "1.2 m",
+              "kind": "phrase",
+              "pos": "phrase",
+              "meaning": "1.2米"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "enjoy",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "享受"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "it",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "它；这项服务/优惠"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "free",
+              "kind": "word",
+              "pos": "adverb/adjective",
+              "meaning": "免费地；免费的"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "text-03",
+          "english": "（例句）Mr. Smith and his 1.1-meter-tall son will have lunch at the restaurant in July.",
+          "translation": "史密斯先生和他那位身高1.1米的儿子将在七月去这家餐厅吃午餐。",
+          "parts": [
+            {
+              "text": "Mr. Smith",
+              "kind": "phrase",
+              "pos": "proper noun",
+              "meaning": "史密斯先生"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "和；以及"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "his",
+              "kind": "word",
+              "pos": "possessive pronoun",
+              "meaning": "他的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "1.1-meter-tall",
+              "kind": "word",
+              "pos": "adjective",
+              "meaning": "身高1.1米的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "son",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "儿子"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "will",
+              "kind": "word",
+              "pos": "modal verb",
+              "meaning": "将；会"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "have lunch",
+              "kind": "phrase",
+              "pos": "verb phrase",
+              "meaning": "吃午餐"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "at",
+              "kind": "word",
+              "pos": "preposition",
+              "meaning": "在"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "the",
+              "kind": "word",
+              "pos": "article",
+              "meaning": "这家；该（定冠词）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "restaurant",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "餐厅；饭店"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "in",
+              "kind": "word",
+              "pos": "preposition",
+              "meaning": "在……（时间）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "July",
+              "kind": "word",
+              "pos": "proper noun",
+              "meaning": "七月"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "text-04",
+          "english": "（例句）How much should they pay?",
+          "translation": "他们应该付多少钱？",
+          "parts": [
+            {
+              "text": "How much",
+              "kind": "phrase",
+              "pos": "question phrase",
+              "meaning": "多少；多少钱"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "should",
+              "kind": "word",
+              "pos": "modal verb",
+              "meaning": "应该"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "they",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "他们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "pay",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "支付；付款"
+            },
+            {
+              "text": "?",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "text-05",
+          "english": "（例句）He looked around and spotted a lifeguard nearby.",
+          "translation": "他环顾四周，发现附近有一名救生员。",
+          "parts": [
+            {
+              "text": "He",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "他"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "looked around",
+              "kind": "phrase",
+              "pos": "verb phrase",
+              "meaning": "环顾四周；向四周看"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "并且；然后"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "spotted",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "发现；看见（spot的过去式）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "a",
+              "kind": "word",
+              "pos": "article",
+              "meaning": "一名；一个"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "lifeguard",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "救生员"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "nearby",
+              "kind": "word",
+              "pos": "adverb/adjective",
+              "meaning": "在附近；附近的"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "text-06",
+          "english": "（例句）He quickly ran to him, waving his hands and shouting for help.",
+          "translation": "他迅速跑向那名救生员，一边挥舞双手，一边大声呼救。",
+          "parts": [
+            {
+              "text": "He",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "他"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "quickly",
+              "kind": "word",
+              "pos": "adverb",
+              "meaning": "迅速地；很快地"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "ran",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "跑（run的过去式）"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "to",
+              "kind": "word",
+              "pos": "preposition",
+              "meaning": "向；朝"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "him",
+              "kind": "word",
+              "pos": "pronoun",
+              "meaning": "他；那个人（宾格）"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "waving",
+              "kind": "word",
+              "pos": "present participle",
+              "meaning": "挥舞着；挥动着"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "his",
+              "kind": "word",
+              "pos": "possessive pronoun",
+              "meaning": "他的"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "hands",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "手；双手"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "并且；和"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "shouting",
+              "kind": "word",
+              "pos": "present participle",
+              "meaning": "大声喊叫；呼喊"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "for",
+              "kind": "word",
+              "pos": "preposition",
+              "meaning": "为了；寻求"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "help",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "帮助；救助"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        }
+      ]
+    },
+
+
+
+    
     {
       "id": "text-1",
       "title": "The CARE Club",
