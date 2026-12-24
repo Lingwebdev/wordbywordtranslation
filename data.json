@@ -510,278 +510,135 @@
           "translation": "这让我极其烦恼，因为当所有专家都忙着争论哪种选择最好时，那些想要改善自己生活的人却被各种相互矛盾的信息弄得不知所措。",
           "parts": [
             {
-              "text": "This",
-              "kind": "word",
-              "pos": "pronoun",
-              "meaning": "这；这件事"
-            },
-            {
-              "text": " ",
+              "text": "This ",
               "kind": "plain"
             },
             {
-              "text": "upsets",
-              "kind": "word",
-              "pos": "verb",
-              "meaning": "使烦恼）"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "me",
-              "kind": "plain"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "no end",
-              "kind": "phrase",
-              "pos": "adverbial phrase",
-              "meaning": "非常"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "because",
-              "kind": "word",
-              "pos": "conjunction",
-              "meaning": "因为"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "while",
-              "kind": "word",
-              "pos": "conjunction",
-              "meaning": "当……的时候"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "all",
-              "kind": "plain"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "the",
-              "kind": "plain"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "experts",
-              "kind": "word",
-              "pos": "noun",
-              "meaning": "专家"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "are busy",
+              "text": "upsets me no end",
               "kind": "phrase",
               "pos": "verb phrase",
-              "meaning": "正忙于"
+              "meaning": "让我极其烦恼"
             },
             {
-              "text": " ",
+              "text": " because ",
               "kind": "plain"
             },
             {
-              "text": "debating",
+              "text": "while all the experts are busy debating",
+              "kind": "phrase",
+              "pos": "clause",
+              "meaning": "当所有专家都忙着争论时"
+            },
+            {
+              "text": " which option is best, ",
+              "kind": "plain"
+            },
+            {
+              "text": "the people who want to improve their lives",
+              "kind": "phrase",
+              "pos": "noun phrase",
+              "meaning": "那些想要改善自己生活的人"
+            },
+            {
+              "text": " are left confused by ",
+              "kind": "plain"
+            },
+            {
+              "text": "all of the conflicting information",
+              "kind": "phrase",
+              "pos": "noun phrase",
+              "meaning": "所有相互矛盾的信息"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "text-02",
+          "english": "The end result is that we feel like we can't focus or that we focus on the wrong things and so we take less action, make less progress, and stay the same when we could be improving.",
+          "translation": "最终结果是，我们觉得自己无法集中注意力，或者把注意力放在了错误的事情上，因此我们采取的行动更少，取得的进步更小，并且停滞不前，而实际上我们本可以不断进步。",
+          "parts": [
+            {
+              "text": "The ",
+              "kind": "plain"
+            },
+            {
+              "text": "end result",
+              "kind": "phrase",
+              "pos": "noun phrase",
+              "meaning": "最终结果"
+            },
+            {
+              "text": " is that we ",
+              "kind": "plain"
+            },
+            {
+              "text": "feel like",
+              "kind": "phrase",
+              "pos": "verb phrase",
+              "meaning": "觉得；感觉好像"
+            },
+            {
+              "text": " we can't ",
+              "kind": "plain"
+            },
+            {
+              "text": "focus",
               "kind": "word",
-              "pos": "gerund/present participle",
-              "meaning": "争论"
+              "pos": "verb",
+              "meaning": "集中注意力"
             },
             {
-              "text": " ",
+              "text": " or that we ",
               "kind": "plain"
             },
             {
-              "text": "which",
-              "kind": "word",
-              "pos": "determiner",
-              "meaning": "哪一个"
+              "text": "focus on the wrong things",
+              "kind": "phrase",
+              "pos": "verb phrase",
+              "meaning": "把注意力放在错误的事情上"
             },
             {
-              "text": " ",
+              "text": " and so we ",
               "kind": "plain"
             },
             {
-              "text": "option",
-              "kind": "word",
-              "pos": "noun",
-              "meaning": "选择；选项"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "is",
-              "kind": "plain"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "best",
-              "kind": "plain"
+              "text": "take less action",
+              "kind": "phrase",
+              "pos": "verb phrase",
+              "meaning": "采取较少的行动"
             },
             {
               "text": ", ",
               "kind": "plain"
             },
             {
-              "text": "the",
-              "kind": "word",
-              "pos": "article",
-              "meaning": "这些；该（定冠词）"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "people",
-              "kind": "word",
-              "pos": "noun",
-              "meaning": "人们"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "who",
-              "kind": "word",
-              "pos": "relative pronoun",
-              "meaning": "……的人；引导定语从句"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "want to",
+              "text": "make less progress",
               "kind": "phrase",
               "pos": "verb phrase",
-              "meaning": "想要；希望"
+              "meaning": "取得较少的进步"
             },
             {
-              "text": " ",
+              "text": ", and ",
               "kind": "plain"
             },
             {
-              "text": "improve",
-              "kind": "word",
-              "pos": "verb",
-              "meaning": "改善；提高"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "their",
-              "kind": "word",
-              "pos": "possessive determiner",
-              "meaning": "他们的"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "lives",
-              "kind": "word",
-              "pos": "noun",
-              "meaning": "生活；生命（life的复数形式）"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "are left",
+              "text": "stay the same",
               "kind": "phrase",
-              "pos": "passive verb phrase",
-              "meaning": "被置于……状态"
+              "pos": "verb phrase",
+              "meaning": "停滞不前；保持原样"
             },
             {
-              "text": " ",
+              "text": " when we ",
               "kind": "plain"
             },
             {
-              "text": "confused",
-              "kind": "word",
-              "pos": "adjective/past participle",
-              "meaning": "困惑的"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "by",
-              "kind": "word",
-              "pos": "preposition",
-              "meaning": "被；由于"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "all of",
+              "text": "could be improving",
               "kind": "phrase",
-              "pos": "determiner phrase",
-              "meaning": "所有的"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "the",
-              "kind": "plain"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "conflicting",
-              "kind": "word",
-              "pos": "adjective",
-              "meaning": "相互矛盾的"
-            },
-            {
-              "text": " ",
-              "kind": "plain"
-            },
-            {
-              "text": "information",
-              "kind": "word",
-              "pos": "noun",
-              "meaning": "信息；消息"
+              "pos": "modal verb phrase",
+              "meaning": "本可以不断改善；本可以持续进步"
             },
             {
               "text": ".",
