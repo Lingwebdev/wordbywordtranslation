@@ -7,7 +7,7 @@
       "sentences": [
         {
           "id": "text-01",
-          "english": "(例句)Just 99 yuan all July!",
+          "english": "(Example)Just 99 yuan all July!",
           "translation": "整个七月只要99元！",
           "parts": [
             {
@@ -54,7 +54,7 @@
         },
         {
           "id": "text-02",
-          "english": "（例句）Children under 1.2 m enjoy it free.",
+          "english": "(Example)Children under 1.2 m enjoy it free.",
           "translation": "身高不足1.2米的儿童可以免费享受这项服务。",
           "parts": [
             {
@@ -121,7 +121,7 @@
         },
         {
           "id": "text-03",
-          "english": "（例句）Mr. Smith and his 1.1-meter-tall son will have lunch at the restaurant in July.",
+          "english": "(Example)Mr. Smith and his 1.1-meter-tall son will have lunch at the restaurant in July.",
           "translation": "史密斯先生和他那位身高1.1米的儿子将在七月去这家餐厅吃午餐。",
           "parts": [
             {
@@ -248,7 +248,7 @@
         },
         {
           "id": "text-04",
-          "english": "（例句）How much should they pay?",
+          "english": "(Example)How much should they pay?",
           "translation": "他们应该付多少钱？",
           "parts": [
             {
@@ -295,7 +295,7 @@
         },
         {
           "id": "text-05",
-          "english": "（例句）He looked around and spotted a lifeguard nearby.",
+          "english": "(Example)He looked around and spotted a lifeguard nearby.",
           "translation": "他环顾四周，发现附近有一名救生员。",
           "parts": [
             {
@@ -332,7 +332,7 @@
               "text": "spotted",
               "kind": "word",
               "pos": "verb",
-              "meaning": "发现；看见（spot的过去式）"
+              "meaning": "???（spot的过去式）"
             },
             {
               "text": " ",
@@ -372,7 +372,7 @@
         },
         {
           "id": "text-06",
-          "english": "（例句）He quickly ran to him, waving his hands and shouting for help.",
+          "english": "(Example)He quickly ran to him, waving his hands and shouting for help.",
           "translation": "他迅速跑向那名救生员，一边挥舞双手，一边大声呼救。",
           "parts": [
             {
