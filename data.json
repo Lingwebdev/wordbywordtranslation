@@ -3,6 +3,1846 @@
 
 
     {
+      "title": "Senior High School Life",
+      "sentences": [
+        {
+          "id": 1,
+          "english": "“Your playful days are over,” my brother said to me when he knew I was going to be a senior high school student.",
+          "translation": "“当我哥哥得知我要成为一名高中生时，他对我说：‘你无忧无虑、尽情玩耍的日子结束了。’”",
+          "parts": [
+            {
+              "text": "“",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "Your",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "你的"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "playful days",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "快乐玩耍的日子；无忧无虑的时光"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "are over",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "结束了"
+            },
+            {
+              "text": ",",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "”",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "my",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "我的"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "brother",
+              "kind": "word",
+              "pos": "名词",
+              "meaning": "兄弟；哥哥/弟弟"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "said to me",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "对我说"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "when",
+              "kind": "word",
+              "pos": "词语",
+              "meaning": "当……时"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "he",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "他"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "knew",
+              "kind": "word",
+              "pos": "动词",
+              "meaning": "知道；得知"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "I",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "我"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "was going to be",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "将要成为"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "a senior high school student",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "一名高中生"
+            },
+            {
+              "text": ".",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "english": "Then he continued telling me that senior high school life was boring because I had to do a large amount of homework every day and that the subjects were much more difficult than those of junior high school.",
+          "translation": "接着，他继续告诉我，高中生活很无聊，因为我每天必须做大量的家庭作业，而且高中课程比初中课程难得多。",
+          "parts": [
+            {
+              "text": "Then",
+              "kind": "word",
+              "pos": "副词",
+              "meaning": "然后"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "he",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "他"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "continued telling me",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "继续告诉我"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "that",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "那个；引导从句"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "senior high school life",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "高中生活"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "was boring",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "很无聊"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "because",
+              "kind": "word",
+              "pos": "介词/连词/副词",
+              "meaning": "因为"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "I",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "我"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "had to do",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "不得不做；必须做"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "a large amount of",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "大量的"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "homework",
+              "kind": "word",
+              "pos": "名词",
+              "meaning": "家庭作业"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "every day",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "每天"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "连词",
+              "meaning": "和；并且"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "that",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "那个；引导从句"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "the",
+              "kind": "word",
+              "pos": "冠词",
+              "meaning": "这；那（定冠词）"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "subjects",
+              "kind": "word",
+              "pos": "名词",
+              "meaning": "学科；课程"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "were",
+              "kind": "word",
+              "pos": "词语",
+              "meaning": "是；处于"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "much more difficult than",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "比……难得多"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "those of junior high school",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "初中（的课程）"
+            },
+            {
+              "text": ".",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "english": "I stepped into the school gate with a nervous heart.",
+          "translation": "我怀着忐忑不安的心情走进了校门。",
+          "parts": [
+            {
+              "text": "I",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "我"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "stepped into",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "走进；踏入"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "the school gate",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "校门"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "with a nervous heart",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "怀着紧张不安的心情"
+            },
+            {
+              "text": ".",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "english": "However, I was surprised to find what I experienced there was completely different from what my brother had told me.",
+          "translation": "然而，我惊讶地发现，我在那里所经历的一切与哥哥告诉我的完全不同。",
+          "parts": [
+            {
+              "text": "However",
+              "kind": "word",
+              "pos": "副词",
+              "meaning": "然而"
+            },
+            {
+              "text": ",",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "I",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "我"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "was surprised to find",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "惊讶地发现"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "what I experienced there",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "我在那里所经历的一切"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "was",
+              "kind": "word",
+              "pos": "词语",
+              "meaning": "是；处于"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "completely different from",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "与……完全不同"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "what",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "……的事物；什么"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "my",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "我的"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "brother",
+              "kind": "word",
+              "pos": "名词",
+              "meaning": "兄弟；哥哥/弟弟"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "had told me",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "曾告诉我"
+            },
+            {
+              "text": ".",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "english": "The teachers gave excellent lessons in their own special way.",
+          "translation": "老师们以各自独特的方式给我们上了精彩的课。",
+          "parts": [
+            {
+              "text": "The",
+              "kind": "word",
+              "pos": "冠词",
+              "meaning": "这；那（定冠词）"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "teachers",
+              "kind": "word",
+              "pos": "词语",
+              "meaning": "教师"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "gave excellent lessons",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "上精彩的课；讲授优秀的课程"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "in their own special way",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "以他们各自独特的方式"
+            },
+            {
+              "text": ".",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "english": "They talked with me in a natural and fair way, as if I had been an adult.",
+          "translation": "他们以一种自然、平等的方式与我交谈，仿佛我已经是一个成年人了。",
+          "parts": [
+            {
+              "text": "They",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "他们"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "talked with me",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "与我交谈"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "in a natural and fair way",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "以一种自然且平等的方式"
+            },
+            {
+              "text": ",",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "as if",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "好像；仿佛"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "I",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "我"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "had been",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "已经是"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "an adult",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "一个成年人"
+            },
+            {
+              "text": ".",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "english": "All of them were so knowledgeable and they not only explained the contents of textbooks but also provided extra information from other sources.",
+          "translation": "他们所有人都知识渊博；他们不仅讲解课本内容，还从其他来源提供额外的信息。",
+          "parts": [
+            {
+              "text": "All of them",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "他们所有人"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "were",
+              "kind": "word",
+              "pos": "词语",
+              "meaning": "是；处于"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "so knowledgeable",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "如此知识渊博"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "连词",
+              "meaning": "和；并且"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "they",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "他们"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "not",
+              "kind": "word",
+              "pos": "限定词/助动词/副词",
+              "meaning": "不"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "only",
+              "kind": "word",
+              "pos": "限定词/助动词/副词",
+              "meaning": "仅仅；只"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "explained",
+              "kind": "word",
+              "pos": "动词",
+              "meaning": "解释；讲解"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "the contents of textbooks",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "课本的内容"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "but",
+              "kind": "word",
+              "pos": "连词",
+              "meaning": "但是"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "also",
+              "kind": "word",
+              "pos": "限定词/助动词/副词",
+              "meaning": "也；而且"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "provided",
+              "kind": "word",
+              "pos": "动词",
+              "meaning": "提供"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "extra information",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "额外的信息"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "from other sources",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "来自其他来源"
+            },
+            {
+              "text": ".",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "english": "Every word they said in classes made me so excited and interested that I had a strong desire to take in as much as I could.",
+          "translation": "他们在课堂上说的每一个词都让我感到非常兴奋和感兴趣，以至于我强烈渴望尽可能多地吸收知识。",
+          "parts": [
+            {
+              "text": "Every word",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "每一个词"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "they",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "他们"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "said",
+              "kind": "word",
+              "pos": "动词",
+              "meaning": "说"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "in classes",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "在课堂上"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "made me so excited and interested that",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "让我如此兴奋和感兴趣，以至于……"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "I",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "我"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "had",
+              "kind": "word",
+              "pos": "动词",
+              "meaning": "有；不得不（语境义）"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "a strong desire to",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "强烈地渴望……"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "take in",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "吸收；理解"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "as much as I could",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "尽可能多地"
+            },
+            {
+              "text": ".",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "english": "In fact, my playful days were not over at all in senior high school.",
+          "translation": "事实上，在高中，我尽情玩耍的日子根本没有结束。",
+          "parts": [
+            {
+              "text": "In fact",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "事实上"
+            },
+            {
+              "text": ",",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "my",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "我的"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "playful days",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "快乐玩耍的日子；无忧无虑的时光"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "were not over at all",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "根本没有结束"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "in senior high school",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "在高中"
+            },
+            {
+              "text": ".",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "english": "There were many kinds of after-school activities I could take part in, such as sports meetings, the art festival, the English corner, outings and so on.",
+          "translation": "有许多种我可以参加的课外活动，例如运动会、艺术节、英语角、外出游玩等等。",
+          "parts": [
+            {
+              "text": "There were",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "有；存在"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "many kinds of",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "许多种"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "after-school activities",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "课外活动"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "I",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "我"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "could",
+              "kind": "word",
+              "pos": "动词",
+              "meaning": "能够；可以"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "take part in",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "参加"
+            },
+            {
+              "text": ",",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "such as",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "例如"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "sports meetings",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "运动会"
+            },
+            {
+              "text": ",",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "the art festival",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "艺术节"
+            },
+            {
+              "text": ",",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "the English corner",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "英语角"
+            },
+            {
+              "text": ",",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "outings",
+              "kind": "word",
+              "pos": "名词",
+              "meaning": "外出游玩；远足"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "and so on",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "等等"
+            },
+            {
+              "text": ".",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "english": "Best of all, generally, students rather than teachers organized the activities.",
+          "translation": "最重要的是，通常是学生而不是老师组织这些活动。",
+          "parts": [
+            {
+              "text": "Best of all",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "最重要的是；最好的是"
+            },
+            {
+              "text": ",",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "generally",
+              "kind": "word",
+              "pos": "副词",
+              "meaning": "通常；一般来说"
+            },
+            {
+              "text": ",",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "students",
+              "kind": "word",
+              "pos": "名词",
+              "meaning": "学生"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "rather than",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "而不是"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "teachers",
+              "kind": "word",
+              "pos": "词语",
+              "meaning": "教师"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "organized the activities",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "组织这些活动"
+            },
+            {
+              "text": ".",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "english": "Through that process, I improved my leadership abilities and communication skills.",
+          "translation": "在这一过程中，我提高了自己的领导能力和沟通技巧。",
+          "parts": [
+            {
+              "text": "Through that process",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "通过这一过程；在这一过程中"
+            },
+            {
+              "text": ",",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "I",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "我"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "improved",
+              "kind": "word",
+              "pos": "动词",
+              "meaning": "提高；改善"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "my",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "我的"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "leadership abilities",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "领导能力"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "连词",
+              "meaning": "和；并且"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "communication skills",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "沟通技巧"
+            },
+            {
+              "text": ".",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "english": "I became mature and was not a kid any more.",
+          "translation": "我变得成熟，不再是一个孩子了。",
+          "parts": [
+            {
+              "text": "I",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "我"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "became mature",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "变得成熟"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "and",
+              "kind": "word",
+              "pos": "连词",
+              "meaning": "和；并且"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "was",
+              "kind": "word",
+              "pos": "词语",
+              "meaning": "是；处于"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "not",
+              "kind": "word",
+              "pos": "限定词/助动词/副词",
+              "meaning": "不"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "a",
+              "kind": "word",
+              "pos": "冠词",
+              "meaning": "一；一个"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "kid",
+              "kind": "word",
+              "pos": "名词",
+              "meaning": "孩子"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "any",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "任何"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "more",
+              "kind": "word",
+              "pos": "限定词/助动词/副词",
+              "meaning": "更；更多"
+            },
+            {
+              "text": ".",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "english": "Now if anyone asks me, “Through your process of growing up, which part has been the most impressive up till now?”",
+          "translation": "现在，如果有人问我：“在你的成长过程中，到目前为止哪一段经历给你留下了最深刻的印象？”",
+          "parts": [
+            {
+              "text": "Now",
+              "kind": "word",
+              "pos": "副词",
+              "meaning": "现在"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "if anyone asks me",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "如果有人问我"
+            },
+            {
+              "text": ",",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "“",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "Through",
+              "kind": "word",
+              "pos": "介词/连词/副词",
+              "meaning": "通过"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "your",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "你的"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "process of growing up",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "成长过程"
+            },
+            {
+              "text": ",",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "which part",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "哪一部分；哪一段经历"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "has",
+              "kind": "word",
+              "pos": "限定词/助动词/副词",
+              "meaning": "有；已经（助动词）"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "been",
+              "kind": "word",
+              "pos": "限定词/助动词/副词",
+              "meaning": "是；处于"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "the most impressive",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "最令人印象深刻的"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "up till now",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "直到现在；迄今为止"
+            },
+            {
+              "text": "?",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "”",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "english": "Well, the answer will absolutely be my “senior high school life”.",
+          "translation": "嗯，答案绝对是我的“高中生活”。",
+          "parts": [
+            {
+              "text": "Well",
+              "kind": "word",
+              "pos": "副词",
+              "meaning": "嗯；那么"
+            },
+            {
+              "text": ",",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "the answer",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "答案"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "will absolutely be",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "绝对会是"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "my",
+              "kind": "word",
+              "pos": "代词",
+              "meaning": "我的"
+            },
+            {
+              "text": " ",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "“",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": "senior high school life",
+              "kind": "phrase",
+              "pos": "短语",
+              "meaning": "高中生活"
+            },
+            {
+              "text": "”",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            },
+            {
+              "text": ".",
+              "kind": "plain",
+              "pos": "",
+              "meaning": ""
+            }
+          ]
+        }
+      ]
+    },
+
+
+    {
       "title": "Frank Carduna: A Day in the Life of a Gym Instructor",
       "sentences": [
         {
