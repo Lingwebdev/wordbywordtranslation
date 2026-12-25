@@ -2,6 +2,1085 @@
   "texts": [
 
 
+    {
+      "title": "Frank Carduna: A Day in the Life of a Gym Instructor",
+      "sentences": [
+        {
+          "id": "frank-001",
+          "english": "I am Frank Carduna.",
+          "translation": "我是弗兰克·卡杜纳。",
+          "parts": [
+            {
+              "text": "I am",
+              "kind": "phrase",
+              "meaning": "我是"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "Frank Carduna",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "弗兰克·卡杜纳（人名）"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-002",
+          "english": "I work as a gym instructor (教练) in a sports centre.",
+          "translation": "我在一家体育中心当健身教练。",
+          "parts": [
+            {
+              "text": "I work as",
+              "kind": "phrase",
+              "meaning": "我担任"
+            },
+            {
+              "text": " a ",
+              "kind": "plain"
+            },
+            {
+              "text": "gym instructor",
+              "kind": "phrase",
+              "meaning": "健身教练"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "in a sports centre",
+              "kind": "phrase",
+              "meaning": "在一家体育中心"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-003",
+          "english": "I usually get up at 5 a.m. and make a cup of coffee, without which I’m not at my best.",
+          "translation": "我通常早上5点起床，冲一杯咖啡，没有它我状态就不佳。",
+          "parts": [
+            {
+              "text": "I usually",
+              "kind": "phrase",
+              "meaning": "我通常"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "get up",
+              "kind": "phrase",
+              "meaning": "起床"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "at 5 a.m.",
+              "kind": "phrase",
+              "meaning": "早上5点"
+            },
+            {
+              "text": " and ",
+              "kind": "plain"
+            },
+            {
+              "text": "make a cup of coffee",
+              "kind": "phrase",
+              "meaning": "冲一杯咖啡"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "without which",
+              "kind": "phrase",
+              "meaning": "没有它"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "I’m not at my best",
+              "kind": "phrase",
+              "meaning": "我状态就不佳"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-004",
+          "english": "I drive to work—it takes about fifteen minutes on a good day—usually getting there at about 5:40 a.m.",
+          "translation": "我开车上班——顺利的话大约需要十五分钟——通常在早上5:40左右到达。",
+          "parts": [
+            {
+              "text": "I drive to work",
+              "kind": "phrase",
+              "meaning": "我开车上班"
+            },
+            {
+              "text": "—",
+              "kind": "plain"
+            },
+            {
+              "text": "it takes about fifteen minutes",
+              "kind": "phrase",
+              "meaning": "大约需要十五分钟"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "on a good day",
+              "kind": "phrase",
+              "meaning": "顺利的话"
+            },
+            {
+              "text": "—",
+              "kind": "plain"
+            },
+            {
+              "text": "usually getting there",
+              "kind": "phrase",
+              "meaning": "通常到达那里"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "at about 5:40 a.m.",
+              "kind": "phrase",
+              "meaning": "在早上5:40左右"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-005",
+          "english": "The first thing I do is switch on the lights and then the air conditioning if it’s summer (heating if it’s winter), and the radio as well.",
+          "translation": "我做的第一件事是打开灯，然后如果是夏天就开空调（如果是冬天就开暖气），同时也打开收音机。",
+          "parts": [
+            {
+              "text": "The first thing I do",
+              "kind": "phrase",
+              "meaning": "我做的第一件事"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "is switch on the lights",
+              "kind": "phrase",
+              "meaning": "是打开灯"
+            },
+            {
+              "text": " and then ",
+              "kind": "plain"
+            },
+            {
+              "text": "the air conditioning",
+              "kind": "phrase",
+              "meaning": "空调"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "if it’s summer",
+              "kind": "phrase",
+              "meaning": "如果是夏天"
+            },
+            {
+              "text": " (",
+              "kind": "plain"
+            },
+            {
+              "text": "heating",
+              "kind": "word",
+              "pos": "noun",
+              "meaning": "暖气"
+            },
+            {
+              "text": " if it’s winter), and ",
+              "kind": "plain"
+            },
+            {
+              "text": "the radio as well",
+              "kind": "phrase",
+              "meaning": "收音机也打开"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-006",
+          "english": "We have the radio on all day because our clients like listening to news and music.",
+          "translation": "我们整天开着收音机，因为我们的客户喜欢听新闻和音乐。",
+          "parts": [
+            {
+              "text": "We have the radio on",
+              "kind": "phrase",
+              "meaning": "我们开着收音机"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "all day",
+              "kind": "phrase",
+              "meaning": "整天"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "because",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "因为"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "our clients",
+              "kind": "phrase",
+              "meaning": "我们的客户"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "like listening to",
+              "kind": "phrase",
+              "meaning": "喜欢听"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "news and music",
+              "kind": "phrase",
+              "meaning": "新闻和音乐"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-007",
+          "english": "The sports centre opens at 6 a.m.",
+          "translation": "体育中心早上6点开门。",
+          "parts": [
+            {
+              "text": "The sports centre",
+              "kind": "phrase",
+              "meaning": "体育中心"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "opens",
+              "kind": "word",
+              "pos": "verb",
+              "meaning": "开门"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "at 6 a.m.",
+              "kind": "phrase",
+              "meaning": "早上6点"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-008",
+          "english": "I work in a team of four, although only two of us are ever in the gym at the same time.",
+          "translation": "我在一个四人团队中工作，尽管同一时间只有我们中的两个人在健身房。",
+          "parts": [
+            {
+              "text": "I work in a team of four",
+              "kind": "phrase",
+              "meaning": "我在一个四人团队中工作"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "although",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "尽管"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "only two of us",
+              "kind": "phrase",
+              "meaning": "我们中只有两个人"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "are ever in the gym",
+              "kind": "phrase",
+              "meaning": "在健身房"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "at the same time",
+              "kind": "phrase",
+              "meaning": "同一时间"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-009",
+          "english": "The instructors all wear sports clothes.",
+          "translation": "教练们都穿着运动服。",
+          "parts": [
+            {
+              "text": "The instructors",
+              "kind": "phrase",
+              "meaning": "教练们"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "all wear",
+              "kind": "phrase",
+              "meaning": "都穿着"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "sports clothes",
+              "kind": "phrase",
+              "meaning": "运动服"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-010",
+          "english": "It’s important to be comfortable because we sometimes need to show new clients how to use the machines.",
+          "translation": "穿着舒适很重要，因为我们有时需要向新客户演示如何使用器械。",
+          "parts": [
+            {
+              "text": "It’s important",
+              "kind": "phrase",
+              "meaning": "很重要"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "to be comfortable",
+              "kind": "phrase",
+              "meaning": "穿着舒适"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "because",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "因为"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "we sometimes need to",
+              "kind": "phrase",
+              "meaning": "我们有时需要"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "show new clients",
+              "kind": "phrase",
+              "meaning": "向新客户演示"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "how to use the machines",
+              "kind": "phrase",
+              "meaning": "如何使用器械"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-011",
+          "english": "Besides, our other tasks are quite simple: we check that everyone has their membership card when they come in, and we check that the machines are clean and safe.",
+          "translation": "此外，我们的其他任务相当简单：我们检查每个人进来时是否带了会员卡，并检查器械是否干净安全。",
+          "parts": [
+            {
+              "text": "Besides",
+              "kind": "word",
+              "pos": "adverb",
+              "meaning": "此外"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "our other tasks",
+              "kind": "phrase",
+              "meaning": "我们的其他任务"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "are quite simple",
+              "kind": "phrase",
+              "meaning": "相当简单"
+            },
+            {
+              "text": ": ",
+              "kind": "plain"
+            },
+            {
+              "text": "we check",
+              "kind": "phrase",
+              "meaning": "我们检查"
+            },
+            {
+              "text": " that everyone has their ",
+              "kind": "plain"
+            },
+            {
+              "text": "membership card",
+              "kind": "phrase",
+              "meaning": "会员卡"
+            },
+            {
+              "text": " when they come in, and we check that the ",
+              "kind": "plain"
+            },
+            {
+              "text": "machines are clean and safe",
+              "kind": "phrase",
+              "meaning": "器械干净安全"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-012",
+          "english": "I have a one-hour break for lunch, and I usually do two more hours after lunch.",
+          "translation": "我有一个小时的午休时间，午饭后我通常再工作两个小时。",
+          "parts": [
+            {
+              "text": "I have a one-hour break",
+              "kind": "phrase",
+              "meaning": "我有一个小时的休息"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "for lunch",
+              "kind": "phrase",
+              "meaning": "用于午餐"
+            },
+            {
+              "text": ", and ",
+              "kind": "plain"
+            },
+            {
+              "text": "I usually do two more hours",
+              "kind": "phrase",
+              "meaning": "我通常再工作两个小时"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "after lunch",
+              "kind": "phrase",
+              "meaning": "午饭后"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-013",
+          "english": "I go home at about 2:30 p.m.",
+          "translation": "我大约下午2:30回家。",
+          "parts": [
+            {
+              "text": "I go home",
+              "kind": "phrase",
+              "meaning": "我回家"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "at about 2:30 p.m.",
+              "kind": "phrase",
+              "meaning": "大约下午2:30"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-014",
+          "english": "The best part of the job is meeting people.",
+          "translation": "这份工作最好的部分是结识人。",
+          "parts": [
+            {
+              "text": "The best part of the job",
+              "kind": "phrase",
+              "meaning": "这份工作最好的部分"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "is meeting people",
+              "kind": "phrase",
+              "meaning": "是结识人"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-015",
+          "english": "Our clients range from eighteen-year-old body builders to eighty-year-olds who come to exercise and chat.",
+          "translation": "我们的客户从十八岁的健美爱好者到八十岁来锻炼和聊天的老人都有。",
+          "parts": [
+            {
+              "text": "Our clients",
+              "kind": "phrase",
+              "meaning": "我们的客户"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "range from",
+              "kind": "phrase",
+              "meaning": "从……到……"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "eighteen-year-old body builders",
+              "kind": "phrase",
+              "meaning": "十八岁的健美爱好者"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "to eighty-year-olds",
+              "kind": "phrase",
+              "meaning": "到八十岁的人"
+            },
+            {
+              "text": " who come to ",
+              "kind": "plain"
+            },
+            {
+              "text": "exercise and chat",
+              "kind": "phrase",
+              "meaning": "锻炼和聊天"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-016",
+          "english": "I’ve never had any problems at the sports centre.",
+          "translation": "我在体育中心从未遇到过任何问题。",
+          "parts": [
+            {
+              "text": "I’ve never had",
+              "kind": "phrase",
+              "meaning": "我从未有过"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "any problems",
+              "kind": "phrase",
+              "meaning": "任何问题"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "at the sports centre",
+              "kind": "phrase",
+              "meaning": "在体育中心"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-017",
+          "english": "It’s a really nice job, though it doesn’t pay very well.",
+          "translation": "这是一份非常不错的工作，尽管工资不太高。",
+          "parts": [
+            {
+              "text": "It’s a really nice job",
+              "kind": "phrase",
+              "meaning": "这是一份非常不错的工作"
+            },
+            {
+              "text": ", ",
+              "kind": "plain"
+            },
+            {
+              "text": "though",
+              "kind": "word",
+              "pos": "conjunction",
+              "meaning": "尽管"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "it doesn’t pay very well",
+              "kind": "phrase",
+              "meaning": "工资不太高"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        },
+        {
+          "id": "frank-018",
+          "english": "In the evenings I relax by reading a book and cooking for myself, and I’m usually in bed by 9:30 p.m.",
+          "translation": "晚上我通过读书和自己做饭来放松，通常在晚上9:30之前上床睡觉。",
+          "parts": [
+            {
+              "text": "In the evenings",
+              "kind": "phrase",
+              "meaning": "在晚上"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "I relax by",
+              "kind": "phrase",
+              "meaning": "我通过……放松"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "reading a book",
+              "kind": "phrase",
+              "meaning": "读书"
+            },
+            {
+              "text": " and ",
+              "kind": "plain"
+            },
+            {
+              "text": "cooking for myself",
+              "kind": "phrase",
+              "meaning": "自己做饭"
+            },
+            {
+              "text": ", and ",
+              "kind": "plain"
+            },
+            {
+              "text": "I’m usually in bed",
+              "kind": "phrase",
+              "meaning": "我通常上床睡觉"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "by 9:30 p.m.",
+              "kind": "phrase",
+              "meaning": "在晚上9:30之前"
+            },
+            {
+              "text": ".",
+              "kind": "plain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reading Comprehension Questions",
+      "sentences": [
+        {
+          "id": "q-001",
+          "english": "What does Frank do first after arriving at the sports centre?",
+          "translation": "弗兰克到达体育中心后首先做什么？",
+          "parts": [
+            {
+              "text": "What does Frank do first",
+              "kind": "phrase",
+              "meaning": "弗兰克首先做什么"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "after arriving at the sports centre",
+              "kind": "phrase",
+              "meaning": "到达体育中心后"
+            },
+            {
+              "text": "?",
+              "kind": "plain"
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "english": "Making a cup of coffee.",
+              "translation": "冲一杯咖啡。"
+            },
+            {
+              "key": "B",
+              "english": "Driving fifteen minutes.",
+              "translation": "开车十五分钟。"
+            },
+            {
+              "key": "C",
+              "english": "Switching on the lights.",
+              "translation": "打开灯。"
+            },
+            {
+              "key": "D",
+              "english": "Listening to news and music.",
+              "translation": "听新闻和音乐。"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q-002",
+          "english": "What is included in Frank’s tasks?",
+          "translation": "弗兰克的工作任务包括什么？",
+          "parts": [
+            {
+              "text": "What is included",
+              "kind": "phrase",
+              "meaning": "包括什么"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "in Frank’s tasks",
+              "kind": "phrase",
+              "meaning": "在弗兰克的工作任务中"
+            },
+            {
+              "text": "?",
+              "kind": "plain"
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "english": "Leading a team of four.",
+              "translation": "带领一个四人团队。"
+            },
+            {
+              "key": "B",
+              "english": "Checking the machines.",
+              "translation": "检查器械。"
+            },
+            {
+              "key": "C",
+              "english": "Selling membership cards.",
+              "translation": "销售会员卡。"
+            },
+            {
+              "key": "D",
+              "english": "Washing sports clothes.",
+              "translation": "清洗运动服。"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q-003",
+          "english": "Which of the following does Frank like best in his job?",
+          "translation": "以下哪一项是弗兰克在工作中最喜欢的？",
+          "parts": [
+            {
+              "text": "Which of the following",
+              "kind": "phrase",
+              "meaning": "以下哪一项"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "does Frank like best",
+              "kind": "phrase",
+              "meaning": "弗兰克最喜欢"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "in his job",
+              "kind": "phrase",
+              "meaning": "在他的工作中"
+            },
+            {
+              "text": "?",
+              "kind": "plain"
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "english": "Reading books.",
+              "translation": "读书。"
+            },
+            {
+              "key": "B",
+              "english": "Cooking for himself.",
+              "translation": "自己做饭。"
+            },
+            {
+              "key": "C",
+              "english": "Building up his body.",
+              "translation": "健身。"
+            },
+            {
+              "key": "D",
+              "english": "Meeting different people.",
+              "translation": "结识不同的人。"
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q-004",
+          "english": "What does Frank think of his job as a gym instructor?",
+          "translation": "弗兰克如何看待他作为健身教练的工作？",
+          "parts": [
+            {
+              "text": "What does Frank think of",
+              "kind": "phrase",
+              "meaning": "弗兰克如何看待"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "his job as a gym instructor",
+              "kind": "phrase",
+              "meaning": "他作为健身教练的工作"
+            },
+            {
+              "text": "?",
+              "kind": "plain"
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "english": "Satisfying.",
+              "translation": "令人满意的。"
+            },
+            {
+              "key": "B",
+              "english": "Complicated.",
+              "translation": "复杂的。"
+            },
+            {
+              "key": "C",
+              "english": "Relaxing.",
+              "translation": "放松的。"
+            },
+            {
+              "key": "D",
+              "english": "Well-paid.",
+              "translation": "高薪的。"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q-005",
+          "english": "Why does Frank write this text?",
+          "translation": "弗兰克为什么写这篇文字？",
+          "parts": [
+            {
+              "text": "Why does Frank write",
+              "kind": "phrase",
+              "meaning": "弗兰克为什么写"
+            },
+            {
+              "text": " ",
+              "kind": "plain"
+            },
+            {
+              "text": "this text",
+              "kind": "phrase",
+              "meaning": "这篇文字"
+            },
+            {
+              "text": "?",
+              "kind": "plain"
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "english": "To share his daily schedule.",
+              "translation": "分享他的日常安排。"
+            },
+            {
+              "key": "B",
+              "english": "To complain about his job.",
+              "translation": "抱怨他的工作。"
+            },
+            {
+              "key": "C",
+              "english": "To introduce the sports centre.",
+              "translation": "介绍体育中心。"
+            },
+            {
+              "key": "D",
+              "english": "To offer tips on exercising.",
+              "translation": "提供锻炼建议。"
+            }
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+
+
 
     {
       "title": "Conflicting Information",
